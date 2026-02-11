@@ -13,7 +13,7 @@ btnSearch.addEventListener('click', () => {
   const query = inputField.value.toLowerCase().trim();
   
   if (db[query]) {
-    resultArea.innerHTML = `<h2>${query.toUpperCase()}</h2><p>${db[query]}</p>`;
+    resultArea.innerHTML = `<h3>${query.toUpperCase()}</h3><p>${db[query]}</p>`;
     resultArea.style.borderColor = "#4ecca3"; // Cambia a verde si lo encuentra
   } else {
     resultArea.innerHTML = `<p>Error 404: Personaje no encontrado en la base de datos.</p>`;

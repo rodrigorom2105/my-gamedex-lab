@@ -39,6 +39,10 @@ button:hover {
   transition: 0.3s;
 }
 
+ul {
+  list-style-position: inside;
+}
+
 .result-card {
   background-color: #16213e;
   padding: 20px;
